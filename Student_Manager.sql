@@ -1,0 +1,12 @@
+CREATE DATABASE Student_Manager;
+USE Student_Manager;
+CREATE TABLE Class(
+	id_class INT PRIMARY KEY AUTO_INCREMENT,
+    name_class VARCHAR(50) NOT NULL
+);
+CREATE TABLE Student(
+	id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(200) NOT NULL,
+    age INT NOT NULL,
+    country VARCHAR(50) NOT NULL
+);
